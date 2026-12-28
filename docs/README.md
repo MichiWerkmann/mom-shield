@@ -1,6 +1,8 @@
 # MOM Shield Website
 
-Live: https://michiwerkmann.github.io/mom-shield/ (GitHub Pages, Branch `main`, Ordner `/docs`)
+Live: https://mom-shield.com/ (GitHub Pages, Branch `main`, Ordner `/docs`)
+
+Die Domain liegt bei Ionos und zeigt per DNS auf GitHub Pages. `docs/CNAME` nicht löschen. Die alte Adresse michiwerkmann.github.io/mom-shield leitet weiter.
 
 ## Ändern
 Die HTML-Dateien in `docs/` werden erzeugt. Texte immer in `src/` ändern, dann im Ordner `website` bauen:

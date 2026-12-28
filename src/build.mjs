@@ -9,7 +9,7 @@ import { support, privacy, imprint, missing } from "./pages.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const docs = path.join(here, "..", "docs");
-const SITE = "https://michiwerkmann.github.io/mom-shield/";
+const SITE = "https://mom-shield.com/";
 
 const sandbox = { window: {}, console };
 vm.runInNewContext(fs.readFileSync(path.join(docs, "assets", "engine.js"), "utf8"), sandbox);
@@ -81,9 +81,11 @@ for (const lang of ["de", "en"]) {
     write(dir + file, layout(make({ lang, base, engine, site: SITE }), { lang, base, file }));
   }
 }
-write("404.html", layout(missing({ lang: "de", base: "/mom-shield/" }), { lang: "de", base: "/mom-shield/", file: "404.html", both: false }));
+write("404.html", layout(missing({ lang: "de", base: "/" }), { lang: "de", base: "/", file: "404.html", both: false }));
 // The old video page was shared as a link, so it keeps working.
 write("video.html", `<!doctype html><html lang="de"><meta charset="utf-8"><title>MOM Shield Video</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=./#video"><link rel="canonical" href="${SITE}"><p><a href="./#video">Zum Video</a></p></html>\n`);
+write("CNAME", "mom-shield.com\n"); // own domain, GitHub Pages reads this file
+write("robots.txt", `User-agent: *\nAllow: /\nSitemap: ${SITE}sitemap.xml\n`);
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${["", "en/"].flatMap((d) => ["", "support.html", "privacy.html", "imprint.html"].map((f) => `<url><loc>${SITE}${d}${f}</loc></url>`)).join("\n")}\n</urlset>\n`);
 
 const shared = [esc, segments, paint, chat].map(String).join("\n");
