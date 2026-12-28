@@ -224,7 +224,7 @@ export function home({ lang, base, engine, site }) {
 
 <section class="band desk light">
   <div class="in split mid">
-    <div><h2>${H(L("Für Windows gibt es noch mehr.", "There is more for Windows."))}</h2></div>
+    <div><h2>${H(L("Für Windows und Mac gibt es noch mehr.", "There is more for Windows and Mac."))}</h2></div>
     <div><p class="lead">${L("Die Desktop-App maskiert neue Dateien in deinen Ordnern automatisch und teilt Projekte und Regeln mit der Erweiterung auf demselben Rechner. Sie ist noch nicht frei erhältlich. Du willst sie früh testen? Schreib uns.",
       "The desktop app masks new files in your folders automatically and shares projects and rules with the extension on the same computer. It is not publicly available yet. Want to test it early? Write to us.")}</p>
     <div class="go"><a class="cta" href="mailto:michael_werkmann@web.de?subject=${encodeURIComponent(L("MOM Shield Desktop testen", "Testing MOM Shield Desktop"))}">${L("Testzugang anfragen", "Ask for early access")}</a></div></div>
