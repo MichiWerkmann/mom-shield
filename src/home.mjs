@@ -77,6 +77,8 @@ export function home({ lang, base, engine, site }) {
   ];
 
   const faq = [
+    ...(lang === "en" ? [["Is this a parental control app?",
+      "No. MOM Shield is for anyone who uses AI at work or at home and wants to keep private details private. The name is a wink: it looks out for you before you hit send, the way a mom would."]] : []),
     [L("Was kostet MOM Shield?", "What does MOM Shield cost?"),
       L("Die Chrome-Erweiterung ist derzeit kostenlos. Du brauchst kein Konto und keine Kreditkarte. Kostenpflichtige Zusatzfunktionen können später dazukommen.",
         "The Chrome extension is currently free. You need no account and no credit card. Paid extras may be added later.")],
@@ -112,7 +114,7 @@ export function home({ lang, base, engine, site }) {
     <div>
       <h1 aria-label="${L("Die KI muss nicht wissen, wer Petra Lindqvist ist.", "The AI doesn't need to know who Petra Lindqvist is.")}"><span aria-hidden="true">${L("Die KI muss nicht wissen, wer ", "The AI doesn't need to know who ")}<span class="swap"><span class="was">Petra Lindqvist</span><span class="now">[[PERSON_001]]</span></span> ${L("ist.", "is.")}</span></h1>
       <p class="lead">${L("MOM Shield ersetzt Namen, Adressen und Kontodaten durch Platzhalter, bevor deine Nachricht an ChatGPT, Claude oder Gemini geht. In der Antwort liest du wieder die echten Namen. Nur du.",
-        "MOM Shield replaces names, addresses and bank details with placeholders before your message goes to ChatGPT, Claude or Gemini. In the answer you read the real names again. Only you.")}</p>
+        "<b class=\"says\">Mom always said: don't tell strangers everything.</b> MOM Shield replaces names, addresses and bank details with placeholders before your message goes to ChatGPT, Claude or Gemini. In the answer you read the real names again. Only you.")}</p>
       <div class="go"><a class="cta" href="${store}">${add}</a><span class="fine">${L("Ohne Konto. Ohne Server.", "No account. No server.")}</span></div>
       ${phone}
     </div>
@@ -237,7 +239,7 @@ export function home({ lang, base, engine, site }) {
 <section class="band end">
   <div class="in"><h2>${H(L("Frag die KI alles. Verrate ihr nichts.", "Ask the AI anything. Tell it nothing."))}</h2>
   <div class="go"><a class="cta" href="${store}">${add}</a></div>
-  <p class="fine">${L("Für Chrome am Computer. Derzeit kostenlos, rund 100 MB.", "For Chrome on a computer. Currently free, about 100 MB.")}</p>${phone}</div>
+  <p class="fine">${L("Für Chrome am Computer. Derzeit kostenlos, rund 100 MB.", "Mom would approve. For Chrome on a computer, currently free, about 100 MB.")}</p>${phone}</div>
 </section>
 </main>
 <script type="application/json" id="data">${JSON.stringify(data).replace(/</g, "\\u003c")}</script>
