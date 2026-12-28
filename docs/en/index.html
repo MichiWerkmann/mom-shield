@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>MOM Shield: use ChatGPT without giving away names</title>
+<meta name="description" content="The Chrome extension replaces names, IBANs, addresses and passwords with placeholders before they reach ChatGPT, Claude, Gemini, Grok or Perplexity. Local, no account, currently free.">
+<meta name="theme-color" content="#1b60ee">
+<link rel="canonical" href="https://michiwerkmann.github.io/mom-shield/en/">
+<link rel="alternate" hreflang="de" href="https://michiwerkmann.github.io/mom-shield/">
+<link rel="alternate" hreflang="en" href="https://michiwerkmann.github.io/mom-shield/en/">
+<link rel="alternate" hreflang="x-default" href="https://michiwerkmann.github.io/mom-shield/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOM Shield">
+<meta property="og:title" content="MOM Shield: use ChatGPT without giving away names">
+<meta property="og:description" content="The Chrome extension replaces names, IBANs, addresses and passwords with placeholders before they reach ChatGPT, Claude, Gemini, Grok or Perplexity. Local, no account, currently free.">
+<meta property="og:url" content="https://michiwerkmann.github.io/mom-shield/en/">
+<meta property="og:image" content="https://michiwerkmann.github.io/mom-shield/assets/og-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon192.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<link rel="preload" href="../assets/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"MOM Shield","applicationCategory":"SecurityApplication","operatingSystem":"Chrome","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"url":"https://michiwerkmann.github.io/mom-shield/","installUrl":"https://chromewebstore.google.com/detail/cbogcmmcpmhjggmpdbmipncdpmigfjaj"}</script>
+</head>
+<body>
+<header class="top"><div class="in">
+<a class="brand" href="../en/"><img src="../assets/logos/mom-mark.svg" alt="">MOM Shield</a>
+<nav aria-label="Main menu"><a href="../en/#how">How it works</a><a href="../en/#projects">Projects</a><a href="../en/#files">Files</a><a href="../en/#privacy">Privacy</a><a class="keep" href="../en/#questions">Questions</a></nav>
+<a class="lang" href="../" lang="de" hreflang="de" aria-label="Deutsche Version">DE</a>
+<a class="cta small" href="https://chromewebstore.google.com/detail/cbogcmmcpmhjggmpdbmipncdpmigfjaj?hl=en">Install</a>
+</div></header>
+
+<main>
+<section class="hero band">
+  <div class="in">
+    <div>
+      <h1 aria-label="The AI doesn't need to know who Petra Lindqvist is."><span aria-hidden="true">The AI doesn't need to know who <span class="swap"><span class="was">Petra Lindqvist</span><span class="now">[[PERSON_001]]</span></span> is.</span></h1>
+      <p class="lead">MOM Shield replaces names, addresses and bank details with placeholders before your message goes to ChatGPT, Claude or Gemini. In the answer you read the real names again. Only you.</p>
+      <div class="go"><a class="cta" href="https://chromewebstore.google.com/detail/cbogcmmcpmhjggmpdbmipncdpmigfjaj?hl=en">Add to Chrome for free</a><span class="fine">No account. No server.</span></div>
+      <div class="phone"><p>On your phone? MOM Shield runs in Chrome on a computer.</p><button class="quiet" type="button" data-share>Send the link to my computer</button></div>
+    </div>
+    <div class="demo" id="demo" data-show="mine">
+      <div class="bar"><img src="../assets/logos/mom-mark.svg" alt=""><span>MOM Shield</span><span>Live demo<span class="opt">· runs on your device</span></span></div>
+      <div class="chips" role="group" aria-label="Sample texts"><button type="button" data-preset="client" aria-pressed="true">Client</button><button type="button" data-preset="legal" aria-pressed="false">Law firm</button><button type="button" data-preset="claim" aria-pressed="false">Claim</button><button type="button" data-preset="hr" aria-pressed="false">Application</button><button type="button" data-preset="dev" aria-pressed="false">Code</button></div>
+      <div class="seg" role="group" aria-label="View"><button type="button" data-view="mine" aria-pressed="true">My message</button><button type="button" data-view="ai" aria-pressed="false">What the AI sees</button></div>
+      <div class="stage"><div id="demo-back" aria-hidden="true">Please write to Mrs. <mark class="c-PERSON">Petra Lindqvist</mark>, born <mark class="c-DATE">14 March 1979</mark>. The refund goes to IBAN <mark class="c-IBAN">GB29 NWBK 6016 1331 9268 19</mark>. Call her on <mark class="c-PHONE">+44 20 7946 0123</mark> or email <mark class="c-EMAIL">petra@lindqvist.example</mark>.
+</div><textarea id="demo-text" spellcheck="false" autocomplete="off" aria-label="Type your own text">Please write to Mrs. Petra Lindqvist, born 14 March 1979. The refund goes to IBAN GB29 NWBK 6016 1331 9268 19. Call her on +44 20 7946 0123 or email petra@lindqvist.example.</textarea><div id="demo-ai" aria-live="polite">Please write to Mrs. <mark class="c-PERSON">[[PERSON_001]]</mark>, born <mark class="c-DATE">[[DATE_001]]</mark>. The refund goes to IBAN <mark class="c-IBAN">[[IBAN_001]]</mark>. Call her on <mark class="c-PHONE">[[PHONE_001]]</mark> or email <mark class="c-EMAIL">[[EMAIL_001]]</mark>.</div></div>
+      <div class="foot"><b id="demo-count">5 details get replaced</b><span>Go ahead, type something of your own.</span><p>The demo uses fixed patterns. The extension also finds names without “Mr.” or “Mrs.”, using its built-in AI.</p></div>
+    </div>
+    <ul class="ais"><li>Works with</li><li><img src="../assets/logos/chatgpt-logo.svg" alt="">ChatGPT</li><li><img src="../assets/logos/claude-logo.svg" alt="">Claude</li><li><img src="../assets/logos/gemini-logo.svg" alt="">Gemini</li><li><img src="../assets/logos/grok-logo.svg" alt="">Grok</li><li><img src="../assets/logos/perplexity-logo.svg" alt="">Perplexity</li></ul>
+  </div>
+</section>
+
+<section class="band light" id="how">
+  <div class="in">
+    <h2><span>You write as always.</span> <span>The AI only knows placeholders.</span></h2>
+    <ol class="trip">
+      <li><h3>You write</h3><p class="msg">Reply to <mark class="c-PERSON">Petra Lindqvist</mark>: the refund is on its way.</p><p>When you hit send, MOM Shield pauses and shows you what will be replaced.</p></li>
+      <li><h3>The AI gets</h3><p class="msg">Reply to <mark class="c-PERSON">[[PERSON_001]]</mark>: the refund is on its way.</p><p>It understands the context. It never learns who is behind it.</p></li>
+      <li><h3>You read</h3><p class="msg">Dear Mrs. <u>Lindqvist</u>, your refund is on its way.</p><p>One click and the answer shows real names. Only on your screen.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band projects" id="projects">
+  <div class="in">
+    <div class="split"><h2><span>Switch the AI.</span> <span>Keep your project.</span></h2><p class="lead">Your documents live in a project next to the chat. ChatGPT today, Claude tomorrow: tick the files and the AI gets them masked.</p></div>
+    <div class="pick" role="group" aria-label="Choose an AI"><button type="button" data-ai="chatgpt" aria-pressed="true"><img src="../assets/logos/chatgpt-logo.svg" alt="">ChatGPT</button><button type="button" data-ai="claude" aria-pressed="false"><img src="../assets/logos/claude-logo.svg" alt="">Claude</button><button type="button" data-ai="gemini" aria-pressed="false"><img src="../assets/logos/gemini-logo.svg" alt="">Gemini</button><button type="button" data-ai="grok" aria-pressed="false"><img src="../assets/logos/grok-logo.svg" alt="">Grok</button><button type="button" data-ai="perplexity" aria-pressed="false"><img src="../assets/logos/perplexity-logo.svg" alt="">Perplexity</button></div>
+    <div class="win">
+      <div class="url"><i></i><i></i><i></i><span id="addr">chatgpt.com</span></div>
+      <div id="chat" aria-live="polite"><div class="me"><p class="docs"><span>Document 1.docx</span><span>Document 2.xlsx</span></p><p>Summarise the framework agreement.</p></div>
+<div class="bot"><img src="../assets/logos/chatgpt-logo.svg" alt="" width="26" height="26"><div><p>The agreement with <u>Nordwind Logistics Ltd</u> runs for 24 months, payment within 30 days. Your contact is <u>Marek Nowak</u>.</p><p class="save">Save answer to “Nordwind Logistics”</p></div></div></div>
+      <div class="side"><div class="bar"><img src="../assets/logos/mom-mark.svg" alt=""><span>MOM Shield</span><span>local</span></div>
+        <ul class="tree"><li class="p">Nordwind Logistics<b>5</b></li><li class="on">Framework agreement.docx</li><li class="on">Price list 2026.xlsx</li><li>Kickoff minutes.pdf</li><li>Business card.jpg</li><li>Quote Nordwind.docx</li><li class="p">Taxes 2025<b>12</b></li></ul>
+        <p class="fake">Load into chat</p></div>
+    </div>
+    <div class="three">
+      <div><h3>Connect a whole folder</h3><p>New and changed files join the project masked when you sync.</p></div>
+      <div><h3>Save results with real names</h3><p>Answers and generated Word, Excel or PDF files go into the project with one click.</p></div>
+      <div><h3>Hide file names too</h3><p>“Client-Miller-Lawsuit.docx” can become “Document 1.docx”.</p></div>
+    </div>
+    <div class="film" id="video"><div><h3>All of it in 40 seconds</h3><p>From a contract full of personal data to a finished quote, with three different AIs.</p></div>
+      <video controls preload="none" playsinline poster="../assets/projekte-en.jpg" src="../assets/projekte-en.mp4" width="1280" height="720"></video></div>
+  </div>
+</section>
+
+<section class="band files light" id="files">
+  <div class="in">
+    <div>
+      <h2><span>In PDFs too.</span> <span>In photos too.</span></h2>
+      <p class="lead">Drop a file into the chat. MOM Shield catches it, masks it and shows it to you the way the AI will get it.</p>
+      <div class="seg" id="modes" role="group" aria-label="Invoice view"><button type="button" data-mode="original" aria-pressed="false">Original</button><button type="button" data-mode="token" aria-pressed="true">Placeholders</button><button type="button" data-mode="black" aria-pressed="false">Blackout</button></div>
+      <dl>
+        <div><dt>Word and Excel</dt><dd>stay Word and Excel. Only the sensitive parts are replaced.</dd></div>
+        <div><dt>PDF</dt><dd>keeps its layout. Where that isn't safe, the AI gets the masked text.</dd></div>
+        <div><dt>Screenshots, photos and scans</dt><dd>are read by built-in text recognition right in your browser. Here you choose between placeholders and blackout.</dd></div>
+      </dl>
+    </div>
+    <div class="paper" id="paper" data-mode="token">
+      <p><span class="s c-ORG"><i>Albrecht Painting Ltd</i><i>[[ORG_001]]</i></span><br><span class="s c-ADDRESS"><i>48 Oak Street, Bristol</i><i>[[ADDRESS_001]]</i></span></p>
+      <h3>Invoice</h3>
+      <p>to <span class="s c-PERSON"><i>Petra Lindqvist</i><i>[[PERSON_001]]</i></span><br><span class="s c-ADDRESS"><i>12 Mill Lane, London</i><i>[[ADDRESS_002]]</i></span><br><br></p>
+      <div class="r"><span>Paint living room, 38 m²</span><span>€551.00</span></div>
+      <div class="r"><span>Paint and materials</span><span>€96.40</span></div>
+      <div class="r"><span>Travel</span><span>€35.00</span></div>
+      <div class="r"><span>19% VAT</span><span>€129.66</span></div>
+      <div class="r"><span>Total</span><span>€812.06</span></div>
+      <p><br>Please pay to <span class="s c-IBAN"><i>DE89 3704 0044 0532 0130 00</i><i>[[IBAN_001]]</i></span><br>Questions to <span class="s c-EMAIL"><i>jonas@albrecht.example</i><i>[[EMAIL_001]]</i></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="band light">
+  <div class="in">
+    <h2><span>All of this gets noticed.</span></h2>
+    <ul class="wall"><li class="c-PERSON">Names</li><li class="c-ORG">Companies</li><li class="c-ADDRESS">Addresses</li><li class="c-EMAIL">Emails</li><li class="c-PHONE">Phone numbers</li><li class="c-IBAN">IBANs</li><li class="c-DATE">Dates of birth</li><li class="c-ID">Tax IDs</li><li class="c-CREDIT_CARD">Credit cards</li><li class="c-HEALTH">Diagnoses</li><li class="c-ID">Passport numbers</li><li class="c-PASSWORD">Passwords</li><li class="c-SECRET">API-Keys</li><li class="c-ID">Social security numbers</li><li class="c-ID">Case numbers</li><li class="c-IP">IP addresses</li></ul>
+    <div class="three">
+      <div><h3>A small AI that stays with you</h3><p>It ships inside the extension and finds names even without “Mr.” or “Mrs.” in front. Offline.</p></div>
+      <div><h3>Checks instead of guessing</h3><p>For IBANs, credit cards or tax IDs, MOM Shield verifies the checksum. That avoids false alarms.</p></div>
+      <div><h3>Learns your words</h3><p>Project name, customer number, code name: select it once and it is always masked.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band who light">
+  <div class="in">
+    <h2><span>For everything you didn't dare paste into ChatGPT.</span></h2>
+    <ul class="jobs"><li><h3>Law firm</h3><p>Summarise a claim, check a brief, draft a client letter.</p><button type="button" data-try="legal">Try an example</button></li><li><h3>Insurance</h3><p>Sort a claim, read an expert report, write follow-up questions.</p><button type="button" data-try="claim">Try an example</button></li><li><h3>HR</h3><p>Compare CVs, write rejections, phrase references.</p><button type="button" data-try="hr">Try an example</button></li><li><h3>Freelancers</h3><p>Quotes, invoices and client emails, without handing over the clients.</p><button type="button" data-try="client">Try an example</button></li><li><h3>Developers</h3><p>Debug logs and configs without giving away keys and passwords.</p><button type="button" data-try="dev">Try an example</button></li></ul>
+  </div>
+</section>
+
+<section class="band trust light" id="privacy">
+  <div class="in">
+    <div>
+      <h2><span>Your data stays with you.</span></h2>
+      <p class="lead">Protection that collects data itself would be no protection. So with MOM Shield there is nowhere for it to go.</p>
+      <div class="honest"><h3>What we don't promise</h3><p>No detection is perfect. Take a look at the preview before you send. That is what it is for.</p></div>
+    </div>
+    <ul class="facts">
+      <li><h3>No server, no account, no tracking</h3><p>Detection and text recognition run in your browser.</p></li>
+      <li><h3>Only you hold the key</h3><p>Which placeholder belongs to whom is stored on your device and nowhere else.</p></li>
+      <li><h3>You have the final say</h3><p>If MOM Shield finds something, nothing goes out until you confirm. Click a highlight to release it.</p></li>
+      <li><h3>When in doubt, nothing is sent</h3><p>If masking ever fails, the original is not sent.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band desk light">
+  <div class="in split mid">
+    <div><h2><span>There is more for Windows.</span></h2></div>
+    <div><p class="lead">The desktop app masks new files in your folders automatically and shares projects and rules with the extension on the same computer. It is not publicly available yet. Want to test it early? Write to us.</p>
+    <div class="go"><a class="cta" href="mailto:michael_werkmann@web.de?subject=Testing%20MOM%20Shield%20Desktop">Ask for early access</a></div></div>
+  </div>
+</section>
+
+<section class="band faq light" id="questions">
+  <div class="in"><h2><span>Good questions.</span></h2>
+  <div><details><summary>What does MOM Shield cost?</summary><p>The Chrome extension is currently free. You need no account and no credit card. Paid extras may be added later.</p></details><details><summary>Do you get my data?</summary><p>No. There is no MOM Shield server that could receive it. Detection, text recognition in images and the placeholder mapping all run in your browser.</p></details><details><summary>Does the AI understand the placeholders?</summary><p>Usually, yes. [[PERSON_001]] tells it that a person is meant, and the same person always gets the same name. If it really needs a value, such as a date to calculate with, you release it with one click.</p></details><details><summary>Does MOM Shield find everything?</summary><p>No, no detection can promise that. That is why you see a preview before anything is sent. If something is missing, select it with the mouse and it will be masked from then on.</p></details><details><summary>Does this make me GDPR compliant?</summary><p>MOM Shield pseudonymises data before it goes to the AI provider. That lowers the risk considerably but does not replace a legal assessment. Check your use case with your data protection officer.</p></details><details><summary>Which AIs and browsers are supported?</summary><p>ChatGPT, Claude, Gemini, Grok (also on x.com) and Perplexity, each in the browser. MOM Shield is made for Chrome on a computer. It does not work on phones, in the AI providers' own apps or in Microsoft Copilot.</p></details><details><summary>Why is the extension about 100 MB?</summary><p>Because the AI model that finds names and the text recognition for images are already inside. Nothing has to be downloaded later and nothing is sent anywhere.</p></details></div></div>
+</section>
+
+<section class="band end">
+  <div class="in"><h2><span>Ask the AI anything.</span> <span>Tell it nothing.</span></h2>
+  <div class="go"><a class="cta" href="https://chromewebstore.google.com/detail/cbogcmmcpmhjggmpdbmipncdpmigfjaj?hl=en">Add to Chrome for free</a></div>
+  <p class="fine">For Chrome on a computer. Currently free, about 100 MB.</p><div class="phone"><p>On your phone? MOM Shield runs in Chrome on a computer.</p><button class="quiet" type="button" data-share>Send the link to my computer</button></div></div>
+</section>
+</main>
+<script type="application/json" id="data">{"presets":{"client":"Please write to Mrs. Petra Lindqvist, born 14 March 1979. The refund goes to IBAN GB29 NWBK 6016 1331 9268 19. Call her on +44 20 7946 0123 or email petra@lindqvist.example.","legal":"Review the claim. Claimant is Mrs. Petra Lindqvist, defendant is Nordwind Logistics Ltd, represented by Mr. Marek Nowak.","claim":"Summarise the claim: policyholder Mrs. Petra Lindqvist, phone +44 20 7946 0123, email petra@lindqvist.example, payout to IBAN GB29 NWBK 6016 1331 9268 19.","hr":"Write a kind rejection to Mr. Jonas Albrecht, 48 Oak Street, email jonas.albrecht@example.com, phone (512) 555-0143. He asked for 68,000 a year.","dev":"Why do I get a 401? OPENAI_API_KEY=sk-proj-A1b2C3d4E5f6G7h8I9j0K1l2M3n4, login admin@nordwind-logistics.example, password: Summer2026!"},"one":"1 detail gets replaced","many":"# details get replaced","chats":{"chatgpt":{"name":"ChatGPT","host":"chatgpt.com","docs":["Document 1.docx","Document 2.xlsx"],"ask":"Summarise the framework agreement.","answer":["The agreement with ","Nordwind Logistics Ltd"," runs for 24 months, payment within 30 days. Your contact is ","Marek Nowak","."],"logo":"../assets/logos/chatgpt-logo.svg","save":"Save answer to “Nordwind Logistics”"},"claude":{"name":"Claude","host":"claude.ai","docs":["Document 1.docx","Document 2.xlsx"],"ask":"Which deadlines do I need to watch?","answer":["You can cancel with three months' notice. ","Nordwind Logistics Ltd"," must announce price changes six weeks ahead, in writing to ","Marek Nowak","."],"logo":"../assets/logos/claude-logo.svg","save":"Save answer to “Nordwind Logistics”"},"gemini":{"name":"Gemini","host":"gemini.google.com","docs":["Document 1.docx","Document 2.xlsx"],"ask":"Turn this into an email to the contact.","answer":["Dear Mr. ","Nowak",", thank you for the draft. We have two questions about the prices from 500 pallets."],"logo":"../assets/logos/gemini-logo.svg","save":"Save answer to “Nordwind Logistics”"},"grok":{"name":"Grok","host":"grok.com","docs":["Document 1.docx","Document 2.xlsx"],"ask":"Where is the contract bad for me?","answer":["The volume discount only starts at 500 pallets. Worth raising with ","Marek Nowak","."],"logo":"../assets/logos/grok-logo.svg","save":"Save answer to “Nordwind Logistics”"},"perplexity":{"name":"Perplexity","host":"perplexity.ai","docs":["Document 1.docx","Document 2.xlsx"],"ask":"Explain the liability clause simply.","answer":["If goods break in transit, ","Nordwind Logistics Ltd"," is liable up to the agreed cap."],"logo":"../assets/logos/perplexity-logo.svg","save":"Save answer to “Nordwind Logistics”"}},"home":"https://michiwerkmann.github.io/mom-shield/en/","copied":"Link copied"}</script>
+<script src="../assets/engine.js" defer></script>
+<script src="../assets/site.js" defer></script>
+<footer><div class="in">
+<a class="brand" href="../en/"><img src="../assets/logos/mom-mark.svg" alt="">MOM Shield</a>
+<a href="../en/support.html">Help and contact</a><a href="../en/privacy.html">Privacy policy</a><a href="../en/imprint.html">Legal notice</a>
+<p>© 2026 Michael Werkmann. All people and data in the examples are made up. MOM Shield is independent and not affiliated with the providers of the AI services mentioned.</p>
+</div></footer>
+</body>
+</html>

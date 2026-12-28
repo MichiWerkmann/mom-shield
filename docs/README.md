@@ -1,34 +1,23 @@
 # MOM Shield Website
 
-This folder is ready for GitHub Pages.
+Live: https://michiwerkmann.github.io/mom-shield/ (GitHub Pages, Branch `main`, Ordner `/docs`)
 
-Included media assets:
+## Ändern
+Die HTML-Dateien in `docs/` werden erzeugt. Texte immer in `src/` ändern, dann im Ordner `website` bauen:
 
-- `assets/logo.png`
-- `assets/demo-usecase.mp4`
-- `assets/mom-shield-promo.mp4`
-- `assets/before-masking.jpg`
-- `assets/after-masking.jpg`
-- `assets/upload-protection.png`
-- `assets/inactive.png`
+    node src/build.mjs
 
-Recommended GitHub Pages setup:
+- `src/home.mjs`: Startseite, jeder Text als `L("deutsch", "english")`
+- `src/pages.mjs`: Hilfe, Datenschutz, Impressum
+- `src/build.mjs`: Kopf, Fuß, Menü
+- `src/client.js`, `src/shared.mjs`: Live-Demo und Umschalter
+- `docs/assets/site.css`: Gestaltung
 
-1. Push this repository to GitHub.
-2. Open repository settings.
-3. Go to Pages.
-4. Select "Deploy from a branch".
-5. Select the branch you use for publishing.
-6. Select `/docs` as the Pages folder.
+## Bei jedem neuen Release der Erweiterung
+1. `docs/assets/engine.js` durch `vendor/pii-mom.js` aus dem veröffentlichten Store-Paket ersetzen und neu bauen.
+2. Unterstützte KI-Seiten, Dateitypen, Preis und Berechtigungen in `home.mjs` und `pages.mjs` abgleichen.
 
-Use these URLs in the Chrome Web Store after GitHub Pages is live:
-
-- Website URL: `https://michiwerkmann.github.io/mom-shield/`
-- Privacy Policy URL: `https://michiwerkmann.github.io/mom-shield/privacy.html`
-- Support URL: `https://michiwerkmann.github.io/mom-shield/support.html`
-
-Before publishing, verify provider details in:
-
-- `privacy.html`
-- `support.html`
-- `imprint.html`
+## Regeln
+- Nur behaupten, was die im Store veröffentlichte Version kann. Kein „100 % sicher“, „DSGVO-konform“ als Garantie oder „für immer kostenlos“.
+- Keine externen Schriften, Skripte oder Statistikdienste. Die Seite verbietet Netzwerkzugriffe per Content Security Policy.
+- `latest.json` ist der Update-Feed der Desktop-App und gehört nicht zur Website.

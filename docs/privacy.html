@@ -1,159 +1,73 @@
 <!doctype html>
-<html lang="en">
+<html lang="de">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title data-i18n="privacy.title">Privacy Policy - MOM Shield</title>
-  <meta name="description" data-i18n-attr="content:privacy.desc" content="Privacy Policy for MOM Shield - Privacy & PII Mask for ChatGPT, Claude, Gemini, Grok.">
-  <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/icon32.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icon192.png">
-  <link rel="apple-touch-icon" href="assets/icon192.png">
-  <link rel="stylesheet" href="styles.css">
-  <script src="i18n.js" defer></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Datenschutzerklärung von MOM Shield</title>
+<meta name="description" content="Welche Daten die Chrome-Erweiterung MOM Shield und diese Website verarbeiten.">
+<meta name="theme-color" content="#1b60ee">
+<link rel="canonical" href="https://michiwerkmann.github.io/mom-shield/privacy.html">
+<link rel="alternate" hreflang="de" href="https://michiwerkmann.github.io/mom-shield/privacy.html">
+<link rel="alternate" hreflang="en" href="https://michiwerkmann.github.io/mom-shield/en/privacy.html">
+<link rel="alternate" hreflang="x-default" href="https://michiwerkmann.github.io/mom-shield/en/privacy.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOM Shield">
+<meta property="og:title" content="Datenschutzerklärung von MOM Shield">
+<meta property="og:description" content="Welche Daten die Chrome-Erweiterung MOM Shield und diese Website verarbeiten.">
+<meta property="og:url" content="https://michiwerkmann.github.io/mom-shield/privacy.html">
+<meta property="og:image" content="https://michiwerkmann.github.io/mom-shield/assets/og-de.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/icon192.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+
 </head>
 <body>
-  <header class="site-header">
-    <nav class="nav" data-i18n-attr="aria-label:nav.aria" aria-label="Main navigation">
-      <a class="brand" href="index.html">
-        <img src="assets/icon48.png" data-i18n-attr="alt:brand.alt" alt="MOM Shield logo">
-        <span>MOM Shield</span>
-      </a>
-      <div class="nav-links">
-        <a href="index.html#features" data-i18n="nav.features">Features</a>
-        <a href="video.html" data-i18n="nav.video">Video</a>
-        <a href="privacy.html" data-i18n="nav.privacy">Privacy</a>
-        <a href="support.html" data-i18n="nav.support">Support</a>
-        <a href="imprint.html" data-i18n="nav.imprint">Legal Notice</a>
-        <span class="lang-switch" role="group" data-i18n-attr="aria-label:lang.switch.aria" aria-label="Choose language">
-          <button type="button" class="lang-btn" data-lang-btn="en" aria-pressed="true">EN</button>
-          <button type="button" class="lang-btn" data-lang-btn="de" aria-pressed="false">DE</button>
-        </span>
-      </div>
-    </nav>
-  </header>
-
-  <main>
-    <div class="page-title">
-      <p class="section-kicker" data-i18n="privacy.kicker">Effective date: 2026-04-23</p>
-      <h1 data-i18n="privacy.h1">Privacy Policy</h1>
-      <p data-i18n="privacy.intro">MOM Shield is designed to mask sensitive data locally in your browser before supported AI chat services receive it.</p>
-    </div>
-
-    <article class="content">
-      <section>
-        <h2 data-i18n="privacy.s1.h2">1. Controller / Provider</h2>
-        <p data-i18n="privacy.s1.p">
-          Michael Werkmann<br>
-          Kolpingstreet 4<br>
-          73453 Abtgmuend<br>
-          Germany<br>
-          <a href="mailto:michael_werkmann@web.de">michael_werkmann@web.de</a>
-        </p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s2.h2">2. What MOM Shield Does</h2>
-        <p data-i18n="privacy.s2.p1">MOM Shield - Privacy &amp; PII Mask for ChatGPT, Claude, Gemini, Grok is a browser extension that masks sensitive data in chat inputs and supported upload files locally in the browser before the content is passed to a supported AI chat website.</p>
-        <p data-i18n="privacy.s2.p2">Supported target sites currently include ChatGPT, Claude/Anthropic, Gemini, and Grok Web.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s3.h2">3. Data Processed by MOM Shield</h2>
-        <p data-i18n="privacy.s3.p">MOM Shield may process the following data locally when users enter it into a supported page or select it for upload:</p>
-        <ul>
-          <li data-i18n="privacy.s3.li1">text entered into chat input fields</li>
-          <li data-i18n="privacy.s3.li2">contents of supported upload files — in the browser extension: txt, md, csv, json, xml, html, log, docx, xlsx, and text-based PDF files; in the desktop app (v1.8+) additionally JPG, PNG, screenshots, and scanned/image-only PDFs processed via local OCR</li>
-          <li data-i18n="privacy.s3.li3">local extension settings, such as enabled status, upload masking setting, strict privacy mode, and history mode</li>
-          <li data-i18n="privacy.s3.li4">locally generated masking placeholders and mappings if unmask history is enabled</li>
-        </ul>
-        <p data-i18n="privacy.s3.p2">This content may contain personal or sensitive information, such as names, email addresses, phone numbers, financial data, identifiers, credentials, or document contents.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s4.h2">4. Local Processing</h2>
-        <p data-i18n="privacy.s4.p">MOM Shield processes content locally in the user's browser.</p>
-        <ul>
-          <li data-i18n="privacy.s4.li1">masking is performed on the user's device</li>
-          <li data-i18n="privacy.s4.li2">content selected for masking is not sent to a server operated by the extension provider</li>
-          <li data-i18n="privacy.s4.li3">the current version does not use a provider-operated cloud service for content processing</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s5.h2">5. Purpose of Processing</h2>
-        <ul>
-          <li data-i18n="privacy.s5.li1">detecting sensitive data in text inputs and files</li>
-          <li data-i18n="privacy.s5.li2">replacing detected values with masking placeholders</li>
-          <li data-i18n="privacy.s5.li3">optionally restoring masked values locally if unmask history is enabled</li>
-          <li data-i18n="privacy.s5.li4">storing local settings so the extension works as configured by the user</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s6.h2">6. Legal Basis</h2>
-        <p data-i18n="privacy.s6.p">Where GDPR applies, processing is generally based on Article 6(1)(b) GDPR where processing is required to provide the functionality requested by the user, and Article 6(1)(f) GDPR where there is a legitimate interest in data security, confidentiality, and safer use of AI services.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s7.h2">7. Storage and Retention</h2>
-        <p data-i18n="privacy.s7.p1">MOM Shield stores data only in the user's local browser environment. This may include settings in chrome.storage.local and optional local unmask history if enabled by the user.</p>
-        <p data-i18n="privacy.s7.p2">Retention depends on the user's configuration, browser environment, and extension usage. Data may be removed when the extension is uninstalled or local browser data is cleared.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s8.h2">8. Sharing With Third Parties</h2>
-        <p data-i18n="privacy.s8.p1">MOM Shield does not send processed content to the extension provider.</p>
-        <p data-i18n="privacy.s8.p2">Content may be passed to the AI chat website chosen by the user after local processing. Further processing by the selected AI chat website is governed by that provider's own privacy policy.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s9.h2">9. No Sale, Advertising, or Tracking Use</h2>
-        <ul>
-          <li data-i18n="privacy.s9.li1">MOM Shield does not sell user data</li>
-          <li data-i18n="privacy.s9.li2">MOM Shield does not use processed content for advertising</li>
-          <li data-i18n="privacy.s9.li3">MOM Shield does not use processed content for creditworthiness, lending, or scoring purposes</li>
-          <li data-i18n="privacy.s9.li4">MOM Shield does not operate tracking for masked content</li>
-        </ul>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s10.h2">10. Pricing and Future Paid Features</h2>
-        <p data-i18n="privacy.s10.p">MOM Shield is currently available free of charge. Optional paid features may be introduced in the future. If future versions add accounts, license checks, payment processing, or provider-operated servers, this privacy policy and the Chrome Web Store disclosures must be updated before those features are released.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s11.h2">11. Security</h2>
-        <p data-i18n="privacy.s11.p">MOM Shield is designed to process data locally and sparingly. Users should note that overall security also depends on their browser environment, target website, device security, and general browsing behavior.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s12.h2">12. User Rights</h2>
-        <p data-i18n="privacy.s12.p">Where applicable, users may have legal rights to access, rectification, deletion, restriction of processing, data portability, and objection.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s13.h2">13. Changes to This Policy</h2>
-        <p data-i18n="privacy.s13.p">This policy may be updated if functionality, legal requirements, or processing details change. The published version is the applicable version.</p>
-      </section>
-
-      <section>
-        <h2 data-i18n="privacy.s14.h2">14. Contact</h2>
-        <p data-i18n="privacy.s14.p">Privacy questions: <a href="mailto:michael_werkmann@web.de">michael_werkmann@web.de</a></p>
-      </section>
-    </article>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div data-i18n="footer.copyright.rights">&copy; 2026 MOM Shield. All rights reserved.</div>
-      <div class="footer-links">
-        <a href="index.html" data-i18n="footer.home">Home</a>
-        <a href="video.html" data-i18n="footer.video">Video</a>
-        <a href="support.html" data-i18n="footer.support.short">Support</a>
-        <a href="imprint.html" data-i18n="footer.imprint">Legal Notice</a>
-      </div>
-    </div>
-  </footer>
+<header class="top"><div class="in">
+<a class="brand" href="./"><img src="assets/logos/mom-mark.svg" alt="">MOM Shield</a>
+<nav aria-label="Hauptmenü"><a href="./#so-gehts">So geht's</a><a href="./#projekte">Projekte</a><a href="./#dateien">Dateien</a><a href="./#datenschutz">Datenschutz</a><a class="keep" href="./#fragen">Fragen</a></nav>
+<a class="lang" href="en/privacy.html" lang="en" hreflang="en" aria-label="English version">EN</a>
+<a class="cta small" href="https://chromewebstore.google.com/detail/cbogcmmcpmhjggmpdbmipncdpmigfjaj?hl=de">Installieren</a>
+</div></header>
+<main class="legal"><h1>Datenschutzerklärung</h1><p class="date">Stand: 28. Dezember 2026</p>
+<p>Diese Erklärung gilt für die Chrome-Erweiterung MOM Shield und für diese Website. Kurz gesagt: Die Erweiterung verarbeitet deine Inhalte nur auf deinem Gerät. Wir erhalten sie nicht.</p>
+<h2>1. Verantwortlicher</h2>
+<p>Michael Werkmann<br>Kolpingstraße 4<br>73453 Abtsgmünd<br>Deutschland<br><a href="mailto:michael_werkmann@web.de">michael_werkmann@web.de</a></p>
+<h2>2. Was die Erweiterung verarbeitet</h2>
+<p>Auf den unterstützten KI-Seiten (ChatGPT, Claude, Gemini, Grok, Perplexity) verarbeitet MOM Shield:</p>
+<ul><li>Text, den du in das Chatfeld eingibst</li><li>Dateien und Bilder, die du hochlädst oder in ein Projekt legst, einschließlich Texterkennung in Bildern und Scans</li><li>Antworten und Dateien der KI, um Platzhalter durch die echten Werte zu ersetzen und sie auf deinen Wunsch zu speichern</li><li>Downloads von den unterstützten KI-Seiten, um dir das Speichern im Projekt anzubieten; andere Downloads werden ignoriert</li><li>deine Einstellungen und eigenen Regeln</li></ul>
+<p>Darin können personenbezogene Daten stecken, auch besonders schützenswerte wie Gesundheitsangaben, sowie Kontodaten und Passwörter. Genau diese soll MOM Shield erkennen und ersetzen.</p>
+<h2>3. Wo die Verarbeitung stattfindet</h2>
+<p>Erkennung, Texterkennung und das KI-Modell für Namen sind in der Erweiterung enthalten und laufen in deinem Browser. Es gibt keinen Server von uns, an den Inhalte gesendet werden. Die Erweiterung enthält kein Tracking und keine Werbung.</p>
+<h2>4. Was gespeichert wird</h2>
+<p>Im Speicher deines Browsers liegen die Zuordnung zwischen Platzhaltern und echten Werten, deine Projekte und Dokumente, Regeln und Einstellungen. Diese Daten sind nicht zusätzlich verschlüsselt. Schütze deshalb dein Benutzerkonto auf dem Computer.</p>
+<p>Verbindest du einen Ordner, liest MOM Shield die Dateien darin und legt maskierte Kopien und KI-Ergebnisse in Unterordnern ab. Gespeicherte Antworten können auch in deinem Download-Ordner landen.</p>
+<p>Die Daten bleiben, bis du sie löschst oder die Erweiterung entfernst. Dateien auf deinem Computer löschst du selbst.</p>
+<h2>5. Was der KI-Anbieter bekommt</h2>
+<p>Nach deiner Freigabe geht die maskierte Nachricht oder Datei an die KI-Seite, die du gerade nutzt. Werte, die du freigibst oder die nicht erkannt wurden, gehen unverändert mit. Für die weitere Verarbeitung gilt die Datenschutzerklärung des jeweiligen Anbieters.</p>
+<p>Speicherst du eine von ChatGPT erzeugte Datei, ruft die Erweiterung sie vom Dateispeicher von ChatGPT ab (oaiusercontent.com).</p>
+<h2>6. Verbindung zur Desktop-App</h2>
+<p>Nutzt du zusätzlich die MOM-Shield-App für Windows und verbindest sie, tauschen beide Programme Regeln, Projekte und Dokumente auf demselben Computer aus (Adresse 127.0.0.1). Diese Daten verlassen den Computer dabei nicht.</p>
+<h2>7. Diese Website</h2>
+<p>Die Website liegt bei GitHub Pages, einem Dienst der GitHub, Inc., USA. Beim Aufruf verarbeitet GitHub technisch notwendige Daten wie deine IP-Adresse, um die Seite auszuliefern und den Dienst abzusichern. Rechtsgrundlage ist unser berechtigtes Interesse an einer sicheren Bereitstellung (Art. 6 Abs. 1 lit. f DSGVO). Näheres steht in der <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+<p>Wir setzen keine Cookies und keine Analysedienste ein. Schriften und Videos kommen von dieser Website selbst. Text, den du in die Live-Demo eintippst, bleibt in deinem Browser und wird weder gesendet noch gespeichert.</p>
+<h2>8. Wenn du uns schreibst</h2>
+<p>Bei einer E-Mail verarbeiten wir deine Adresse und deine Nachricht, um zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO). Wir löschen sie, wenn sie nicht mehr gebraucht wird und keine gesetzliche Pflicht zur Aufbewahrung besteht.</p>
+<h2>9. Keine Weitergabe zu anderen Zwecken</h2>
+<p>Wir verkaufen keine Nutzerdaten, nutzen sie nicht für Werbung und nicht zur Prüfung der Kreditwürdigkeit.</p>
+<h2>10. Deine Rechte</h2>
+<p>Du hast nach der DSGVO das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Du kannst dich außerdem bei einer Datenschutzaufsicht beschweren, zum Beispiel beim Landesbeauftragten für den Datenschutz und die Informationsfreiheit Baden-Württemberg. Auf Daten, die nur auf deinem Gerät liegen, haben wir keinen Zugriff.</p>
+<h2>11. Änderungen</h2>
+<p>Ändern sich Funktionen oder kommen kostenpflichtige Angebote dazu, passen wir diese Erklärung vorher an. Es gilt die hier veröffentlichte Fassung.</p></main>
+<footer><div class="in">
+<a class="brand" href="./"><img src="assets/logos/mom-mark.svg" alt="">MOM Shield</a>
+<a href="support.html">Hilfe und Kontakt</a><a href="privacy.html">Datenschutzerklärung</a><a href="imprint.html">Impressum</a>
+<p>© 2026 Michael Werkmann. Alle Personen und Daten in den Beispielen sind erfunden. MOM Shield ist unabhängig und mit den Anbietern der genannten KI-Dienste nicht verbunden.</p>
+</div></footer>
 </body>
 </html>
